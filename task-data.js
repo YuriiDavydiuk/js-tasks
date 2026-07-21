@@ -506,7 +506,8 @@ const tasksData = [
 - <code>sum()</code> — повертає суму збережених значень (з перевіркою через <code>exist()</code>);<br>
 - <code>mult()</code> — перемножає збережені значення і повертає результат (з перевіркою через <code>exist()</code>).<br><br>
 Якщо вказані властивості в об'єкті відсутні (тобто метод <code>exist()</code> повертає <code>false</code>), методи <code>sum</code> і <code>mult</code> мають повертати рядок <code>'No such properties'</code>.`,
-  },{
+  },
+  {
     id: "33",
     title: "Calc Total Price",
     fileName: "33-calc-total-price.js",
@@ -514,5 +515,136 @@ const tasksData = [
     description: `Напишіть функцію <code>calcTotalPrice(fruits, fruitName)</code>, яка приймає масив об'єктів (<code>fruits</code>) і рядок з назвою фрукта (<code>fruitName</code>).<br><br>
 Функція рахує і повертає загальну вартість фрукта з таким ім'ям (ціна × кількість).<br><br>
 Зверніть увагу, що в масиві може бути кілька об'єктів з однаковою назвою фрукта, це також потрібно врахувати.`,
+  },
+  {
+    id: "34",
+    title: "Get User Names",
+    fileName: "34-get-user-names.js",
+    group: "3. Перебираючі методи масивів.",
+    description: `Напиши стрілочну функцію <code>getUserNames(users)</code>, яка прийматиме один параметр <code>users</code> — масив об’єктів користувачів.<br><br>
+Функція має повертати масив імен усіх користувачів (властивість <code>name</code>) із масиву <code>users</code>.`,
+  },
+  {
+    id: "35",
+    title: "Get Users With Friend",
+    fileName: "35-get-users-with-friend.js",
+    group: "3. Перебираючі методи масивів.",
+    description: `Напиши стрілочну функцію <code>getUsersWithFriend(users, friendName)</code>, яка прийматиме два параметри:<br>
+- перший параметр <code>users</code> — масив об’єктів користувачів;<br>
+- другий параметр <code>friendName</code> — ім’я друга для пошуку.<br><br>
+Функція має повертати масив усіх користувачів із масиву <code>users</code>, у яких є друг з іменем <code>friendName</code>. Друзі кожного користувача зберігаються у властивості <code>friends</code>. Якщо користувачів, у яких є такий друг, немає, то функція має повернути порожній масив.`,
+  },
+  {
+    id: "36",
+    title: "Sort By Descending Friend Count",
+    fileName: "36-sort-by-descending-friend-count.js",
+    group: "3. Перебираючі методи масивів.",
+    description: `Напиши стрілочну функцію <code>sortByDescendingFriendCount(users)</code>, яка прийматиме один параметр <code>users</code> — масив об’єктів користувачів.<br><br>
+Функція має повертати масив усіх користувачів, відсортованих за спаданням кількості їхніх друзів (властивість <code>friends</code>).`,
+  },{
+    id: "37",
+    title: "Total Balance By Gender",
+    fileName: "37-balance-by-gender.js",
+    group: "3. Перебираючі методи масивів.",
+    description: `Напиши стрілочну функцію <code>getTotalBalanceByGender(users, gender)</code>, яка прийматиме два параметри:<br>
+- перший параметр <code>users</code> — масив об’єктів користувачів;<br>
+- другий параметр <code>gender</code> — рядок, що зберігає стать.<br><br>
+Функція має повертати загальний баланс (властивість <code>balance</code>) усіх користувачів, стать яких (властивість <code>gender</code>) збігається зі значенням параметра <code>gender</code>.`,
+  },{
+    id: "38",
+    title: "Customer Object Refactoring",
+    fileName: "38-customer-refactoring.js",
+    group: "4. Ключове слово this.",
+    description: `Виконай рефакторинг методів об'єкта <code>customer</code>, розставивши відсутні <code>this</code> під час звернення до власних властивостей об'єкта.<br><br>
+Перевірте використання <code>this</code> у методах: <code>getBalance()</code>, <code>getDiscount()</code>, <code>setDiscount()</code>, <code>getOrders()</code> та <code>addOrder()</code>.`,
+  },{
+    id: "40",
+    title: "StringBuilder Class",
+    fileName: "40-string-builder-class.js",
+    group: "5. Класи та ООП.",
+    description: `Напиши клас <code>StringBuilder</code>, який приймає один параметр <code>initialValue</code> — довільний рядок, який записується у приватну властивість <code>#value</code> об'єкта, що створюється.<br><br>
+Оголоси наступні методи класу:<br>
+- <code>getValue()</code> — повертає поточне значення приватної властивості <code>#value</code>.<br>
+- <code>padEnd(str)</code> — отримує параметр <code>str</code> (рядок) і додає його в кінець значення приватної властивості <code>#value</code>.<br>
+- <code>padStart(str)</code> — отримує параметр <code>str</code> (рядок) і додає його на початок значення приватної властивості <code>#value</code>.<br>
+- <code>padBoth(str)</code> — отримує параметр <code>str</code> (рядок) і додає його на початок і в кінець значення приватної властивості <code>#value</code>.`,
+  },{
+    id: "41",
+    title: "Square Array Numbers",
+    fileName: "41-square-numbers.js",
+    group: "3. Перебираючі методи масивів.",
+    description: `Дано масив чисел <code>[1, 2, 3, 4, 5]</code>. Створіть новий масив, що містить квадрати кожного елемента вхідного масиву.`,
+  },{
+    id: "42",
+    title: "Flat Array Values",
+    fileName: "42-flat-array-values.js",
+    group: "3. Перебираючі методи масивів.",
+    description: `Дано масив об'єктів. Створіть новий масив, що містить усі значення з масивів <code>values</code> кожного об'єкта, збережені в одному плоскому масиві.`,
+  },{
+    id: "43",
+    title: "Check Age Under 20",
+    fileName: "43-check-age-under-20.js",
+    group: "3. Перебираючі методи масивів.",
+    description: `Дано масив об'єктів. Перевірте, чи є хоча б один об'єкт з віком (властивість <code>age</code>) менше 20 років.<br><br>Очікуваний результат: <code>true</code>.`,
+  },{
+    id: "44",
+    title: "Check All Numbers Even",
+    fileName: "44-check-all-even.js",
+    group: "3. Перебираючі методи масивів.",
+    description: `Дано масив чисел <code>[2, 4, 6, 8, 10]</code>. Перевірте, чи є кожен елемент масиву парним.<br><br>Очікуваний результат: <code>true</code>.`,
+  },{
+    id: "45",
+    title: "Find First Odd Number",
+    fileName: "45-find-first-odd.js",
+    group: "3. Перебираючі методи масивів.",
+    description: `Дано масив чисел <code>[2, 1, 6, 8, 9, 10, 12]</code>. Знайдіть перше непарне число у масиві.`,
+  },{
+    id: "46",
+    title: "Sort Numbers Ascending",
+    fileName: "46-sort-numbers-ascending.js",
+    group: "3. Перебираючі методи масивів.",
+    description: `Дано масив чисел <code>[4, 2, 5, 1, 3]</code>. Відсортуйте його у порядку зростання.<br><br>Очікуваний результат: <code>[1, 2, 3, 4, 5]</code>.`,
+  },{
+    id: "47",
+    title: "Sort Strings Alphabetically",
+    fileName: "47-sort-strings-alphabetically.js",
+    group: "3. Перебираючі методи масивів.",
+    description: `Дано масив рядків <code>["banana", "orange", "apple", "pear"]</code>. Відсортуйте його у порядку алфавіту.<br><br>Очікуваний результат: <code>["apple", "banana", "orange", "pear"]</code>.`,
+  },{
+    id: "48",
+    title: "Sort Objects by Age",
+    fileName: "48-sort-objects-by-age.js",
+    group: "3. Перебираючі методи масивів.",
+    description: `Дано масив об'єктів. Відсортуйте його за віком (властивість <code>age</code>) у порядку зростання.<br><br>Очікуваний результат: <code>[{name: "Bob", age: 19}, {name: "John", age: 27}, {name: "Jane", age: 31}]</code>.`,
+  },{
+    id: "49",
+    title: "Filter Objects by Age",
+    fileName: "49-filter-objects-by-age.js",
+    group: "3. Перебираючі методи масивів.",
+    description: `Дано масив об'єктів. Створіть новий масив, що містить тільки об'єкти, у яких вік (властивість <code>age</code>) більше 20 років.`,
+  },{
+    id: "50",
+    title: "Calculate Array Sum",
+    fileName: "50-calculate-array-sum.js",
+    group: "3. Перебираючі методи масивів.",
+    description: `Дано масив чисел <code>[1, 2, 3, 4, 5]</code>. Застосуйте метод для обчислення суми елементів масиву.<br><br>Очікуваний результат: <code>15</code>.`,
+  },{
+    id: "51",
+    title: "Calculator Class with Method Chaining",
+    fileName: "51-calculator-class.js",
+    group: "5. Класи та ООП.",
+    description: `Розробіть клас <code>Calculator</code>, який дозволяє виконувати арифметичні операції над числом за допомогою методів класу, підтримуючи ланцюжковий виклик (<code>method chaining</code>).<br><br>Вимоги до методів:<br>• <code>number(value)</code> — встановлює початкове значення, повертає <code>this</code>.<br>• <code>add(value)</code>, <code>subtract(value)</code>, <code>multiply(value)</code> — додає/віднімає/множить, повертає <code>this</code>.<br>• <code>divide(value)</code> — ділить на <code>value</code> (викидає помилку при діленні на 0), повертає <code>this</code>.<br>• <code>getResult()</code> — повертає поточний результат обчислень.`,
+  },{
+    id: "52",
+    title: "Client Class with Private Fields",
+    fileName: "52-client-class.js",
+    group: "5. Класи та ООП.",
+    description: `Створіть клас <code>Client</code>, який створює об'єкт із приватними властивостями <code>#login</code> та <code>#email</code>. Забезпечте доступ до цих властивостей через геттери та сеттери <code>login</code> і <code>email</code>.`,
+  },{
+    id: "53",
+    title: "Class Inheritance: Person and Employee",
+    fileName: "53-inheritance.js",
+    group: "5. Класи та ООП.",
+    description: `Створіть базовий клас <code>Person</code> з властивостями <code>name</code>, <code>age</code>, <code>gender</code>, <code>email</code> та методом <code>getDetails()</code>.<br><br>Створіть клас <code>Employee</code>, який успадковує <code>Person</code> і додає властивості <code>salary</code>, <code>department</code> та метод <code>getEmployeeDetails()</code>.`,
   },
 ];
