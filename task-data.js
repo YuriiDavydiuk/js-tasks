@@ -4,7 +4,7 @@ const tasksData = [
     title: "Make Transaction",
     fileName: "01-transaction.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Оголоси функцію <strong>makeTransaction(quantity, pricePerDroid)</strong>, яка очікує два параметри.
     <br><br>
     Функція має повертати рядок з повідомленням про покупку ремонтних дроїдів:
@@ -16,7 +16,7 @@ const tasksData = [
     title: "Get Shipping Message",
     fileName: "02-shipping.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Оголоси функцію <strong>getShippingMessage(country, price, deliveryFee)</strong>, яка очікує три параметри, значення яких будуть задаватися під час її виклику.
     <br><br>
     Функція має повертати рядок з повідомленням про доставку товару в країну користувача:
@@ -33,7 +33,7 @@ const tasksData = [
     title: "Get Element Width",
     fileName: "03-width.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Оголоси функцію <strong>getElementWidth(content, padding, border)</strong>, яка очікує три параметри.
     <br><br>
     Значення всіх параметрів будуть рядками формату <strong>"Npx"</strong> (наприклад, "50px"), де N — це довільне ціле або дробове число.
@@ -53,7 +53,7 @@ const tasksData = [
     title: "Secure Droid Transaction",
     fileName: "04-droid-transaction.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Оголоси функцію <strong>makeTransaction(quantity, pricePerDroid, customerCredits)</strong>, яка очікує три параметри.
     <br><br>
     Функція має розраховувати загальну суму замовлення (вартість усіх дроїдів) та перевіряти, чи вистачить клієнту коштів для оплати.
@@ -81,7 +81,7 @@ const tasksData = [
     title: "Format Message",
     fileName: "05-format-message.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Оголоси функцію <strong>formatMessage(message, maxLength)</strong>, яка приймає рядок та перевіряє його довжину відповідно до заданої максимальної довжини.
     <br><br>
     <strong>Логіка роботи функції:</strong>
@@ -101,7 +101,7 @@ const tasksData = [
     title: "Check For Spam",
     fileName: "06-spam.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Оголоси функцію <strong>checkForSpam(message)</strong>, яка приймає рядок та перевіряє його на вміст заборонених слів <strong>spam</strong> і <strong>sale</strong>.
     <br><br>
     Слова в рядку параметра <code>message</code> можуть бути в довільному регістрі (наприклад, <em>SPAM</em> або <em>sAlE</em>).
@@ -122,7 +122,7 @@ const tasksData = [
     title: "Get Shipping Cost",
     fileName: "07-shipping-cost.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Оголоси функцію <strong>getShippingCost(country)</strong>, яка повинна перевіряти можливість доставки товару в країну користувача та повертати повідомлення про результат.
     <br><br>
     <strong>Обов'язково використовуй інструкцію <code>switch</code>.</strong>
@@ -148,7 +148,7 @@ const tasksData = [
     title: "Check Number",
     fileName: "08-check-number.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Запропонуй користувачу ввести число за допомогою функції <code>prompt()</code> та збережи отримане значення у змінну <code>number</code>.
     <br><br>
     <strong>Логіка роботи програми:</strong>
@@ -163,7 +163,7 @@ const tasksData = [
     title: "Quarter of an Hour",
     fileName: "09-quarter.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `У змінній <code>min</code> лежить випадкове число від 0 до 59.
     <br><br>
     <strong>Логіка роботи програми:</strong>
@@ -182,7 +182,7 @@ const tasksData = [
     title: "Seasons by Number",
     fileName: "10-seasons.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Запитай у користувача число від 1 до 4 за допомогою функції <code>prompt()</code> та збережи отримане значення у змінну <code>num</code>.
     <br><br>
     <strong>Логіка роботи програми (використовуй switch-case):</strong>
@@ -203,7 +203,7 @@ const tasksData = [
     title: "Time Formatter",
     fileName: "11-time-formatter.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Запитай у користувача число (кількість хвилин) за допомогою функції <code>prompt()</code>.
     <br><br>
     <strong>Логіка роботи програми:</strong>
@@ -219,7 +219,7 @@ const tasksData = [
     title: "Admin Login Check",
     fileName: "12-login.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Напиши код, який запитуватиме у користувача логін за допомогою <code>prompt()</code> та виводитиме результат у консоль.
     <br><br>
     <strong>Логіка перевірки логіну:</strong>
@@ -240,7 +240,7 @@ const tasksData = [
     title: "Numbers From 0 to 20",
     fileName: "13-while-loop.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Використай цикл <code>while</code>, щоб вивести в консоль усі числа від <strong>0</strong> до <strong>20</strong> включно.`,
   },
   {
@@ -248,7 +248,7 @@ const tasksData = [
     title: "Descending Numbers",
     fileName: "14-get-numbers.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Оголоси функцію <strong>getNumbers(min, max)</strong>, яка приймає два параметри — мінімальне та максимальне число відповідно.
     <br><br>
     <strong>Логіка роботи функції:</strong>
@@ -269,7 +269,7 @@ const tasksData = [
     title: "Find Minimum",
     fileName: "15-min.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Оголоси функцію <strong>min(a, b)</strong>, яка приймає два числа та повертає менше з них.
     <br><br>
     <strong>Логіка роботи функції:</strong>
@@ -289,7 +289,7 @@ const tasksData = [
     title: "Adult Check",
     fileName: "16-is-adult.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Оголоси функцію <strong>isAdult(age)</strong>, яка приймає число — вік користувача.
     <br><br>
     <strong>Логіка роботи функції:</strong>
@@ -308,7 +308,7 @@ const tasksData = [
     title: "FizzBuzz",
     fileName: "17-fizzbuzz.js",
     date: "2026-07-15",
-    group: "active",
+    group: "1. Змінні та типи. Основи функцій. Розгалуження і цикли.",
     description: `Оголоси функцію <strong>fizzBuzz(num)</strong>, яка приймає число та перевіряє кожне число в діапазоні від 1 до <code>num</code> включно.
     <br><br>
     <strong>Логіка роботи програми:</strong>
@@ -329,7 +329,7 @@ const tasksData = [
     title: "Slugify Title",
     fileName: "18-slugify.js",
     date: "2026-07-16",
-    group: "active",
+    group: "2. Масиви і функції. Об'єкти.",
     description: `Оголоси функцію <strong>slugify(title)</strong>, яка приймає заголовок статті (параметр <code>title</code>) і повертає slug, створений із цього рядка.
     <br><br>
     <strong>Логіка роботи функції:</strong>
@@ -344,7 +344,7 @@ const tasksData = [
     title: "Make Array",
     fileName: "19-make-array.js",
     date: "2026-07-16",
-    group: "active",
+    group: "2. Масиви і функції. Об'єкти.",
     description: `Напиши функцію <strong>makeArray(firstArray, secondArray, maxLength)</strong>, яка приймає три параметри:
     <ul>
       <li><code>firstArray</code> (масив)</li>
@@ -364,7 +364,7 @@ const tasksData = [
     title: "Filter Array",
     fileName: "20-filter-array.js",
     date: "2026-07-16",
-    group: "active",
+    group: "2. Масиви і функції. Об'єкти.",
     description: `Напиши функцію filterArray(numbers, value), яка приймає масив чисел (numbers) та значення (value) як параметри. Функція повинна повертати новий масив лише тих чисел із масиву numbers, які більші за значення value.`,
   },
   {
@@ -372,7 +372,7 @@ const tasksData = [
     title: "Styles & logItems",
     fileName: "21-array-practice.js",
     date: "2026-07-16",
-    group: "active",
+    group: "2. Масиви і функції. Об'єкти.",
     description: `Створіть масив styles з елементами 'jazz' і 'blues'<br>
 Додайте до кінця масиву елемент 'rock-n-roll' за допомогою відповідного методу масивів<br>
 Знайдіть елемент 'blues' у масиві та замініть його на 'classic', використовуючи JavaScript-код<br><br>
@@ -387,7 +387,7 @@ const tasksData = [
     title: "Check Login",
     fileName: "22-check-login.js",
     date: "2026-07-16",
-    group: "active",
+    group: "2. Масиви і функції. Об'єкти.",
     description: `Напишіть функцію checkLogin(array), яка:<br>
  Приймає масив логінів як аргумент.<br>
  Запитує ім'я користувача через prompt.<br>
@@ -401,7 +401,7 @@ const tasksData = [
     title: "Calculate Average",
     fileName: "23-calculate-average.js",
     date: "2026-07-16",
-    group: "active",
+    group: "2. Масиви і функції. Об'єкти.",
     description: `Напишіть функцію calculateAverage(), яка:<br>
 - Приймає довільну кількість аргументів.<br>
 - Повертає їхнє середнє значення.<br>
@@ -412,19 +412,19 @@ const tasksData = [
     title: "Sum Adjacent Numbers",
     fileName: "24-sum-adjacent.js",
     date: "2026-07-16",
-    group: "active",
+    group: "2. Масиви і функції. Об'єкти.",
     description: `Напишіть функцію, яка сумуватиме сусідні числа і додаватиме їх у новий масив.<br><br>
-    Приклад вхідного масиву:<br>
-    <code>const someArr = [22, 11, 34, 5, 12, 13, 14, 15];</code><br><br>
-    Уточнення: складати необхідно перше число з другим, потім друге — з третім, третє — з четвертим і так до кінця.<br>
-    В результаті функція має повертати масив: <code>[33, 45, 39, 17, 25, 27, 29]</code>.`,
+ Приклад вхідного масиву:<br>
+ <code>const someArr = [22, 11, 34, 5, 12, 13, 14, 15];</code><br><br>
+ Уточнення: складати необхідно перше число з другим, потім друге — з третім, третє — з четвертим і так до кінця.<br>
+ В результаті функція має повертати масив: <code>[33, 45, 39, 17, 25, 27, 29]</code>.`,
   },
   {
     id: "25",
     title: "Find Smallest Number",
     fileName: "25-find-smallest.js",
     date: "2026-07-16",
-    group: "active",
+    group: "2. Масиви і функції. Об'єкти.",
     description: `Напишіть функцію findSmallestNumber(numbers), яка:<br>
 - Шукає найменше число в масиві.<br>
 - Містить перевірку, що функція отримує саме масив.<br>
@@ -438,9 +438,81 @@ const tasksData = [
     title: "Find Longest Word",
     fileName: "26-find-longest-word.js",
     date: "2026-07-16",
-    group: "active",
+    group: "2. Масиви і функції. Об'єкти.",
     description: `Напишіть функцію findLongestWord(string), яка приймає довільний рядок, що складається лише зі слів, розділених пробілами (параметр string), і повертатиме найдовше слово у реченні.<br><br>
-    Скористайтесь цим прикладом виклику функції для перевірки її роботи:<br>
-    <code>console.log(findLongestWord("London is the capital of Great Britain")); // 'capital'</code>`,
+ Скористайтесь цим прикладом виклику функції для перевірки її роботи:<br>
+ <code>console.log(findLongestWord("London is the capital of Great Britain")); // 'capital'</code>`,
+  },
+  {
+    id: "27",
+    title: "Is Enough Capacity",
+    fileName: "27-is-enough-capacity.js",
+    date: "2026-07-20",
+    group: "2. Масиви і функції. Об'єкти.",
+    description: `Напиши функцію isEnoughCapacity(products, containerSize), яка обчислює, чи помістяться всі товари в контейнер при пакуванні.<br><br>
+Функція оголошує два параметри:<br>
+- products — об’єкт, у якому ключі містять назви товарів, а їхні значення — кількість цих товарів (наприклад, { apples: 2, grapes: 4 }).<br>
+- containerSize — число, максимальна кількість одиниць товарів, яку в себе може вмістити контейнер.<br><br>
+Функція має повернути результат перевірки, чи помістяться всі товари в контейнер. Тобто порахувати загальну кількість товарів в об’єкті products і повернути true, якщо вона менше або дорівнює containerSize, і false, якщо ні.`,
+  },
+  {
+    id: "28",
+    title: "Calc Average Calories",
+    fileName: "28-calc-average-calories.js",
+    group: "2. Масиви і функції. Об'єкти.",
+    description: `Напиши функцію calcAverageCalories(days), яка повертає середньодобове значення кількості калорій, які спортсмен споживав протягом тижня.<br><br>
+Функція очікує один параметр:<br>
+- days — масив об’єктів. Кожен об’єкт описує день тижня та кількість калорій calories, спожитих спортсменом, у цей день.`,
+  },
+  {
+    id: "29",
+    title: "Profile Methods",
+    fileName: "29-profile-methods.js",
+    group: "2. Масиви і функції. Об'єкти.",
+    description: `Об’єкт profile описує профіль користувача на ігровій платформі. У його властивостях зберігається ім’я профілю username та кількість активних годин playTime, проведених у грі.<br><br>
+<code>const profile = { username: "Jacob", playTime: 300 };</code><br><br>
+Доповни об’єкт profile методами для роботи з його властивостями:<br>
+- Метод <code>changeUsername(newName)</code> повинен приймати рядок (нове ім’я) у параметр newName та змінювати значення властивості username на нове. Нічого не повертає.<br>
+- Метод <code>updatePlayTime(hours)</code> повинен приймати число (кількість годин) у параметр hours та збільшувати на нього значення властивості playTime. Нічого не повертає.<br>
+- Метод <code>getInfo()</code> має повертати рядок формату "&lt;Username&gt; has &lt;amount&gt; active hours!", де &lt;Username&gt; — це ім’я профілю, а &lt;amount&gt; — кількість ігрових годин.`,
+  },
+  {
+    id: "30",
+    title: "User Operations",
+    fileName: "30-user-operations.js",
+    group: "2. Масиви і функції. Об'єкти.",
+    description: `Напишіть скрипт, який для об'єкта <code>user</code> послідовно:<br><br>
+1. Додасть поле <code>mood</code> зі значенням <code>'happy'</code>.<br>
+2. Замінить <code>hobby</code> на <code>'skydiving'</code>.<br>
+3. Замінить значення <code>premium</code> на <code>false</code>.<br>
+4. Виведе вміст об'єкта <code>user</code> у форматі <code>'&lt;ключ&gt;:&lt;значення&gt;'</code>, використовуючи <code>Object.keys()</code> та <code>for...of</code>.<br><br>
+<code>const user = { name: "John", age: 20, hobby: "tenis", premium: true };</code>`,
+  },
+  {
+    id: "31",
+    title: "Team Salaries Sum",
+    fileName: "31-team-salaries.js",
+    group: "2. Масиви і функції. Об'єкти.",
+    description: `Є об'єкт, в якому зберігаються зарплати команди. Напишіть код для додавання усіх зарплат та збережіть результат у змінній <code>sum</code>.<br>Якщо об'єкт <code>salaries</code> порожній, результат має бути <code>0</code>.<br><br><code>const salaries = { Mango: 100, Poly: 160, Ajax: 1470 };</code>`,
+  },
+  {
+    id: "32",
+    title: "Calculator Object",
+    fileName: "32-calculator-object.js",
+    group: "2. Масиви і функції. Об'єкти.",
+    description: `Створіть об'єкт <code>calculator</code> з наступними методами:<br>
+- <code>read(a, b)</code> — приймає два аргументи і зберігає їх як властивості об'єкта;<br>
+- <code>exist()</code> — окремий метод для перевірки наявності потрібних властивостей в об'єкті;<br>
+- <code>sum()</code> — повертає суму збережених значень (з перевіркою через <code>exist()</code>);<br>
+- <code>mult()</code> — перемножає збережені значення і повертає результат (з перевіркою через <code>exist()</code>).<br><br>
+Якщо вказані властивості в об'єкті відсутні (тобто метод <code>exist()</code> повертає <code>false</code>), методи <code>sum</code> і <code>mult</code> мають повертати рядок <code>'No such properties'</code>.`,
+  },{
+    id: "33",
+    title: "Calc Total Price",
+    fileName: "33-calc-total-price.js",
+    group: "2. Масиви і функції. Об'єкти.",
+    description: `Напишіть функцію <code>calcTotalPrice(fruits, fruitName)</code>, яка приймає масив об'єктів (<code>fruits</code>) і рядок з назвою фрукта (<code>fruitName</code>).<br><br>
+Функція рахує і повертає загальну вартість фрукта з таким ім'ям (ціна × кількість).<br><br>
+Зверніть увагу, що в масиві може бути кілька об'єктів з однаковою назвою фрукта, це також потрібно врахувати.`,
   },
 ];
