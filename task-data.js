@@ -646,5 +646,17 @@ const tasksData = [
     fileName: "53-inheritance.js",
     group: "5. Класи та ООП.",
     description: `Створіть базовий клас <code>Person</code> з властивостями <code>name</code>, <code>age</code>, <code>gender</code>, <code>email</code> та методом <code>getDetails()</code>.<br><br>Створіть клас <code>Employee</code>, який успадковує <code>Person</code> і додає властивості <code>salary</code>, <code>department</code> та метод <code>getEmployeeDetails()</code>.`,
+  },{
+    id: "54",
+    title: "Private Bank Account with Closures",
+    fileName: "54-private-account.js",
+    group: "6. Practice",
+    description: `Напишіть функцію <code>createAccount(initialBalance)</code>, яка повертає об'єкт із трьома методами: <code>deposit(amount)</code>, <code>withdraw(amount)</code> та <code>getBalance()</code>.<br><br>Змінна балансу має бути прихована за допомогою замикань (closures) і недоступна напряму ззовні. Метод <code>withdraw</code> має запобігати виходу в мінус.`,
+  },{
+    id: "55",
+    title: "Debounce Function",
+    fileName: "55-debounce-function.js",
+    group: "6. Practice",
+    description: `Напишіть функцію <code>debounce(fn, delay)</code>, яка повертає нову функцію. Вона повинна викликати <code>fn</code> лише один раз — через <code>delay</code> мілісекунд після останнього виклику. Повторні виклики до закінчення затримки мають перезапускати таймер.`,
   },
 ];
