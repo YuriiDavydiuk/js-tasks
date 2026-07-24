@@ -541,7 +541,8 @@ const tasksData = [
     group: "3. Перебираючі методи масивів.",
     description: `Напиши стрілочну функцію <code>sortByDescendingFriendCount(users)</code>, яка прийматиме один параметр <code>users</code> — масив об’єктів користувачів.<br><br>
 Функція має повертати масив усіх користувачів, відсортованих за спаданням кількості їхніх друзів (властивість <code>friends</code>).`,
-  },{
+  },
+  {
     id: "37",
     title: "Total Balance By Gender",
     fileName: "37-balance-by-gender.js",
@@ -550,14 +551,16 @@ const tasksData = [
 - перший параметр <code>users</code> — масив об’єктів користувачів;<br>
 - другий параметр <code>gender</code> — рядок, що зберігає стать.<br><br>
 Функція має повертати загальний баланс (властивість <code>balance</code>) усіх користувачів, стать яких (властивість <code>gender</code>) збігається зі значенням параметра <code>gender</code>.`,
-  },{
+  },
+  {
     id: "38",
     title: "Customer Object Refactoring",
     fileName: "38-customer-refactoring.js",
     group: "4. Ключове слово this.",
     description: `Виконай рефакторинг методів об'єкта <code>customer</code>, розставивши відсутні <code>this</code> під час звернення до власних властивостей об'єкта.<br><br>
 Перевірте використання <code>this</code> у методах: <code>getBalance()</code>, <code>getDiscount()</code>, <code>setDiscount()</code>, <code>getOrders()</code> та <code>addOrder()</code>.`,
-  },{
+  },
+  {
     id: "40",
     title: "StringBuilder Class",
     fileName: "40-string-builder-class.js",
@@ -568,95 +571,174 @@ const tasksData = [
 - <code>padEnd(str)</code> — отримує параметр <code>str</code> (рядок) і додає його в кінець значення приватної властивості <code>#value</code>.<br>
 - <code>padStart(str)</code> — отримує параметр <code>str</code> (рядок) і додає його на початок значення приватної властивості <code>#value</code>.<br>
 - <code>padBoth(str)</code> — отримує параметр <code>str</code> (рядок) і додає його на початок і в кінець значення приватної властивості <code>#value</code>.`,
-  },{
+  },
+  {
     id: "41",
     title: "Square Array Numbers",
     fileName: "41-square-numbers.js",
     group: "3. Перебираючі методи масивів.",
     description: `Дано масив чисел <code>[1, 2, 3, 4, 5]</code>. Створіть новий масив, що містить квадрати кожного елемента вхідного масиву.`,
-  },{
+  },
+  {
     id: "42",
     title: "Flat Array Values",
     fileName: "42-flat-array-values.js",
     group: "3. Перебираючі методи масивів.",
     description: `Дано масив об'єктів. Створіть новий масив, що містить усі значення з масивів <code>values</code> кожного об'єкта, збережені в одному плоскому масиві.`,
-  },{
+  },
+  {
     id: "43",
     title: "Check Age Under 20",
     fileName: "43-check-age-under-20.js",
     group: "3. Перебираючі методи масивів.",
     description: `Дано масив об'єктів. Перевірте, чи є хоча б один об'єкт з віком (властивість <code>age</code>) менше 20 років.<br><br>Очікуваний результат: <code>true</code>.`,
-  },{
+  },
+  {
     id: "44",
     title: "Check All Numbers Even",
     fileName: "44-check-all-even.js",
     group: "3. Перебираючі методи масивів.",
     description: `Дано масив чисел <code>[2, 4, 6, 8, 10]</code>. Перевірте, чи є кожен елемент масиву парним.<br><br>Очікуваний результат: <code>true</code>.`,
-  },{
+  },
+  {
     id: "45",
     title: "Find First Odd Number",
     fileName: "45-find-first-odd.js",
     group: "3. Перебираючі методи масивів.",
     description: `Дано масив чисел <code>[2, 1, 6, 8, 9, 10, 12]</code>. Знайдіть перше непарне число у масиві.`,
-  },{
+  },
+  {
     id: "46",
     title: "Sort Numbers Ascending",
     fileName: "46-sort-numbers-ascending.js",
     group: "3. Перебираючі методи масивів.",
     description: `Дано масив чисел <code>[4, 2, 5, 1, 3]</code>. Відсортуйте його у порядку зростання.<br><br>Очікуваний результат: <code>[1, 2, 3, 4, 5]</code>.`,
-  },{
+  },
+  {
     id: "47",
     title: "Sort Strings Alphabetically",
     fileName: "47-sort-strings-alphabetically.js",
     group: "3. Перебираючі методи масивів.",
     description: `Дано масив рядків <code>["banana", "orange", "apple", "pear"]</code>. Відсортуйте його у порядку алфавіту.<br><br>Очікуваний результат: <code>["apple", "banana", "orange", "pear"]</code>.`,
-  },{
+  },
+  {
     id: "48",
     title: "Sort Objects by Age",
     fileName: "48-sort-objects-by-age.js",
     group: "3. Перебираючі методи масивів.",
     description: `Дано масив об'єктів. Відсортуйте його за віком (властивість <code>age</code>) у порядку зростання.<br><br>Очікуваний результат: <code>[{name: "Bob", age: 19}, {name: "John", age: 27}, {name: "Jane", age: 31}]</code>.`,
-  },{
+  },
+  {
     id: "49",
     title: "Filter Objects by Age",
     fileName: "49-filter-objects-by-age.js",
     group: "3. Перебираючі методи масивів.",
     description: `Дано масив об'єктів. Створіть новий масив, що містить тільки об'єкти, у яких вік (властивість <code>age</code>) більше 20 років.`,
-  },{
+  },
+  {
     id: "50",
     title: "Calculate Array Sum",
     fileName: "50-calculate-array-sum.js",
     group: "3. Перебираючі методи масивів.",
     description: `Дано масив чисел <code>[1, 2, 3, 4, 5]</code>. Застосуйте метод для обчислення суми елементів масиву.<br><br>Очікуваний результат: <code>15</code>.`,
-  },{
+  },
+  {
     id: "51",
     title: "Calculator Class with Method Chaining",
     fileName: "51-calculator-class.js",
     group: "5. Класи та ООП.",
     description: `Розробіть клас <code>Calculator</code>, який дозволяє виконувати арифметичні операції над числом за допомогою методів класу, підтримуючи ланцюжковий виклик (<code>method chaining</code>).<br><br>Вимоги до методів:<br>• <code>number(value)</code> — встановлює початкове значення, повертає <code>this</code>.<br>• <code>add(value)</code>, <code>subtract(value)</code>, <code>multiply(value)</code> — додає/віднімає/множить, повертає <code>this</code>.<br>• <code>divide(value)</code> — ділить на <code>value</code> (викидає помилку при діленні на 0), повертає <code>this</code>.<br>• <code>getResult()</code> — повертає поточний результат обчислень.`,
-  },{
+  },
+  {
     id: "52",
     title: "Client Class with Private Fields",
     fileName: "52-client-class.js",
     group: "5. Класи та ООП.",
     description: `Створіть клас <code>Client</code>, який створює об'єкт із приватними властивостями <code>#login</code> та <code>#email</code>. Забезпечте доступ до цих властивостей через геттери та сеттери <code>login</code> і <code>email</code>.`,
-  },{
+  },
+  {
     id: "53",
     title: "Class Inheritance: Person and Employee",
     fileName: "53-inheritance.js",
     group: "5. Класи та ООП.",
     description: `Створіть базовий клас <code>Person</code> з властивостями <code>name</code>, <code>age</code>, <code>gender</code>, <code>email</code> та методом <code>getDetails()</code>.<br><br>Створіть клас <code>Employee</code>, який успадковує <code>Person</code> і додає властивості <code>salary</code>, <code>department</code> та метод <code>getEmployeeDetails()</code>.`,
-  },{
+  },
+  {
     id: "54",
     title: "Private Bank Account with Closures",
     fileName: "54-private-account.js",
     group: "6. Practice",
     description: `Напишіть функцію <code>createAccount(initialBalance)</code>, яка повертає об'єкт із трьома методами: <code>deposit(amount)</code>, <code>withdraw(amount)</code> та <code>getBalance()</code>.<br><br>Змінна балансу має бути прихована за допомогою замикань (closures) і недоступна напряму ззовні. Метод <code>withdraw</code> має запобігати виходу в мінус.`,
-  },{
+  },
+  {
     id: "55",
     title: "Debounce Function",
     fileName: "55-debounce-function.js",
     group: "6. Practice",
     description: `Напишіть функцію <code>debounce(fn, delay)</code>, яка повертає нову функцію. Вона повинна викликати <code>fn</code> лише один раз — через <code>delay</code> мілісекунд після останнього виклику. Повторні виклики до закінчення затримки мають перезапускати таймер.`,
+  },
+
+  {
+    id: "56",
+    title: "Базовий прототип об’єкта",
+    fileName: "56-basic-prototype.js",
+    group: "7. Prototypes",
+    description: `Створіть об’єкт <code>personProto</code> з методом <code>sayHello()</code>. Створіть <code>person = Object.create(personProto)</code>, додайте властивості <code>name</code> і <code>age</code>, та викличте <code>person.sayHello()</code>. Поясніть, чому метод працює.`,
+  },
+  {
+    id: "57",
+    title: "Пошук властивостей у прототипному ланцюжку",
+    fileName: "57-property-chain.js",
+    group: "7. Prototypes",
+    description: `Додайте до <code>personProto</code> властивість <code>country = "Ukraine"</code> та виведіть <code>person.country</code>. Додайте до <code>person</code> власну властивість <code>country = "Poland"</code> і знову виведіть <code>person.country</code>. Поясніть, звідки береться значення до і після створення власної властивості.`,
+  },
+  {
+    id: "58",
+    title: "Функція‑конструктор та prototype",
+    fileName: "58-constructor-prototype.js",
+    group: "7. Prototypes",
+    description: `Створіть функцію-конструктор <code>Animal(name)</code>. Додайте до <code>Animal.prototype</code> метод <code>speak()</code>, який виводить <code>"Тварина на ім'я [name] видає звук"</code>. Створіть екземпляри <code>cat</code> ("Kitty") та <code>dog</code> ("Rex") і викличте їхній метод <code>speak()</code>.`,
+  },
+  {
+    id: "59",
+    title: "Перевірка прототипу об’єкта",
+    fileName: "59-prototype-check.js",
+    group: "7. Prototypes",
+    description: `Перевірте <code>Object.getPrototypeOf(cat) === Animal.prototype</code> та виведіть <code>Animal.prototype</code> у консоль. Додайте новий метод <code>rename(newName)</code> до <code>Animal.prototype</code> після створення об'єктів і спробуйте його використати.`,
+  },
+  {
+    id: "60",
+    title: "Власні та успадковані властивості",
+    fileName: "60-own-vs-inherited.js",
+    group: "7. Prototypes",
+    description: `Додайте до <code>cat</code> власну властивість <code>color = "black"</code>. Пройдіться по властивостях <code>cat</code> циклом <code>for...in</code> та порівняйте результат із <code>Object.keys(cat)</code>. Поясніть різницю між ними.`,
+  },
+  {
+    id: "61",
+    title: "Створення прототипу через Object.create",
+    fileName: "61-object-create.js",
+    group: "7. Prototypes",
+    description: `Створіть об’єкт <code>carProto</code> з методом <code>drive()</code>, який виводить <code>"Я їду"</code>. Створіть <code>car = Object.create(carProto)</code>, додайте <code>brand</code> та <code>year</code>, викличте <code>car.drive()</code> та перевірте прототип через <code>Object.getPrototypeOf()</code>.`,
+  },
+  {
+    id: "62",
+    title: "Просте наслідування від прототипу",
+    fileName: "62-prototype-inheritance.js",
+    group: "7. Prototypes",
+    description: `Створіть конструктор <code>Dog(name, breed)</code>, викликавши всередині <code>Animal.call(this, name)</code>. Налаштуйте прототип через <code>Dog.prototype = Object.create(Animal.prototype)</code>. Додайте метод <code>bark()</code> та викличте <code>speak()</code> і <code>bark()</code> у екземпляра <code>myDog</code>.`,
+  },
+  {
+    id: "63",
+    title: "Перевірка instanceof",
+    fileName: "63-instanceof-check.js",
+    group: "7. Prototypes",
+    description: `Перевірте оператором <code>instanceof</code> належність об'єкта <code>myDog</code> до <code>Dog</code>, <code>Animal</code> та <code>Object</code>. Опишіть словами принцип роботи <code>instanceof</code>.`,
+  },
+  {
+    id: "64",
+    title: "Прототипи та класовий синтаксис",
+    fileName: "64-class-syntax.js",
+    group: "7. Prototypes",
+    description: `Створіть клас <code>User</code> з конструктором і методом <code>sayHi()</code>. Створіть екземпляр <code>user</code>, викличте метод та перевірте <code>Object.getPrototypeOf(user) === User.prototype</code>. Поясніть зв'язок класів із прототипами.`,
   },
 ];
