@@ -741,4 +741,11 @@ const tasksData = [
     group: "7. Prototypes",
     description: `Створіть клас <code>User</code> з конструктором і методом <code>sayHi()</code>. Створіть екземпляр <code>user</code>, викличте метод та перевірте <code>Object.getPrototypeOf(user) === User.prototype</code>. Поясніть зв'язок класів із прототипами.`,
   },
+  {
+    id: "65",
+    title: "Closures",
+    fileName: "65-closures.js",
+    group: "6. Practice",
+    description: `Напишіть функцію <code>prepare(boxes)</code>, яка повертає функцію-пакувальник. Використайте замикання (closure) для збереження масиву <code>boxStorage</code>. Перевірте, що кожен виклик <code>prepare()</code> створює ізольований стан, а метод <code>pop()</code> зменшує кількість коробок незалежно для кожного пакувальника.`,
+  },
 ];
